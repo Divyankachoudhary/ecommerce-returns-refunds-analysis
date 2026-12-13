@@ -1,0 +1,601 @@
+product_id,product_name,category,brand,unit_price,unit_cost,product_rating
+1001,Beauty_Item_001,Beauty,Brand_26,2979.6,1784.02,3.3
+1002,Fashion_Item_002,Fashion,Brand_23,3634.38,1820.67,4.4
+1003,Sports_Item_003,Sports,Brand_03,5301.41,4039.74,4.0
+1004,Home_Kitchen_Item_004,Home & Kitchen,Brand_07,9167.96,6158.57,4.4
+1005,Electronics_Item_005,Electronics,Brand_07,7071.03,3849.53,3.6
+1006,Electronics_Item_006,Electronics,Brand_10,3888.29,2969.02,3.3
+1007,Beauty_Item_007,Beauty,Brand_17,1160.01,801.04,5.0
+1008,Sports_Item_008,Sports,Brand_11,8478.16,4636.44,5.0
+1009,Home_Kitchen_Item_009,Home & Kitchen,Brand_24,713.64,460.16,4.2
+1010,Fashion_Item_010,Fashion,Brand_23,1960.95,953.5,4.4
+1011,Fashion_Item_011,Fashion,Brand_05,1328.54,841.83,4.3
+1012,Sports_Item_012,Sports,Brand_22,482.52,273.52,3.3
+1013,Accessories_Item_013,Accessories,Brand_21,469.3,255.02,4.4
+1014,Fashion_Item_014,Fashion,Brand_11,4028.72,2599.18,4.0
+1015,Beauty_Item_015,Beauty,Brand_11,1818.06,1176.48,4.7
+1016,Fashion_Item_016,Fashion,Brand_30,3521.69,1697.33,4.5
+1017,Fashion_Item_017,Fashion,Brand_26,1969.51,1375.65,3.5
+1018,Fashion_Item_018,Fashion,Brand_05,4353.42,2464.56,4.2
+1019,Fashion_Item_019,Fashion,Brand_26,2021.5,1378.76,3.0
+1020,Fashion_Item_020,Fashion,Brand_17,5236.14,2981.08,4.7
+1021,Accessories_Item_021,Accessories,Brand_03,6051.39,4148.38,3.5
+1022,Electronics_Item_022,Electronics,Brand_10,33569.72,17403.08,3.0
+1023,Fashion_Item_023,Fashion,Brand_26,4733.11,3050.09,4.6
+1024,Sports_Item_024,Sports,Brand_28,11085.45,5652.48,4.0
+1025,Electronics_Item_025,Electronics,Brand_04,5231.84,3170.41,3.7
+1026,Accessories_Item_026,Accessories,Brand_11,3283.97,2557.11,4.9
+1027,Home_Kitchen_Item_027,Home & Kitchen,Brand_24,3659.04,2720.21,4.6
+1028,Accessories_Item_028,Accessories,Brand_30,1171.65,779.56,3.8
+1029,Fashion_Item_029,Fashion,Brand_18,2267.99,1326.73,3.3
+1030,Fashion_Item_030,Fashion,Brand_07,2289.14,1267.85,3.8
+1031,Electronics_Item_031,Electronics,Brand_25,36296.02,19126.85,3.7
+1032,Electronics_Item_032,Electronics,Brand_20,7257.93,4495.79,2.8
+1033,Electronics_Item_033,Electronics,Brand_14,27055.06,13425.39,3.4
+1034,Fashion_Item_034,Fashion,Brand_09,629.91,311.86,5.0
+1035,Fashion_Item_035,Fashion,Brand_07,1535.77,1026.43,4.2
+1036,Fashion_Item_036,Fashion,Brand_08,3982.33,3068.97,3.5
+1037,Electronics_Item_037,Electronics,Brand_21,20810.65,15477.98,3.1
+1038,Home_Kitchen_Item_038,Home & Kitchen,Brand_18,4167.19,2482.26,4.0
+1039,Accessories_Item_039,Accessories,Brand_25,4640.18,2503.89,3.6
+1040,Beauty_Item_040,Beauty,Brand_11,618.4,384.47,3.5
+1041,Fashion_Item_041,Fashion,Brand_01,553.28,335.67,4.8
+1042,Books_Item_042,Books,Brand_19,1384.21,850.95,3.8
+1043,Books_Item_043,Books,Brand_30,895.98,677.21,4.4
+1044,Sports_Item_044,Sports,Brand_17,5207.86,3868.64,3.3
+1045,Sports_Item_045,Sports,Brand_28,11490.9,7503.55,3.5
+1046,Home_Kitchen_Item_046,Home & Kitchen,Brand_05,8834.88,6448.33,3.0
+1047,Home_Kitchen_Item_047,Home & Kitchen,Brand_02,8846.72,4278.06,4.1
+1048,Beauty_Item_048,Beauty,Brand_03,2942.41,1800.51,4.6
+1049,Electronics_Item_049,Electronics,Brand_05,35421.44,17659.26,3.7
+1050,Books_Item_050,Books,Brand_16,1560.82,983.79,5.0
+1051,Electronics_Item_051,Electronics,Brand_22,5833.87,3279.12,3.0
+1052,Fashion_Item_052,Fashion,Brand_29,2565.64,1428.57,3.2
+1053,Home_Kitchen_Item_053,Home & Kitchen,Brand_23,7870.0,4114.76,4.5
+1054,Books_Item_054,Books,Brand_09,382.54,243.67,3.2
+1055,Fashion_Item_055,Fashion,Brand_02,5345.37,3041.25,3.8
+1056,Electronics_Item_056,Electronics,Brand_30,18403.04,9912.5,4.8
+1057,Fashion_Item_057,Fashion,Brand_15,4153.23,2173.89,3.7
+1058,Sports_Item_058,Sports,Brand_24,11787.85,7695.57,4.8
+1059,Accessories_Item_059,Accessories,Brand_01,4198.97,3228.51,3.3
+1060,Fashion_Item_060,Fashion,Brand_05,5007.66,3647.13,4.5
+1061,Fashion_Item_061,Fashion,Brand_17,1437.38,773.64,4.7
+1062,Home_Kitchen_Item_062,Home & Kitchen,Brand_08,1504.42,949.87,3.6
+1063,Beauty_Item_063,Beauty,Brand_10,1441.82,918.5,4.5
+1064,Electronics_Item_064,Electronics,Brand_15,42547.62,23757.09,4.0
+1065,Fashion_Item_065,Fashion,Brand_16,5626.02,3361.2,4.8
+1066,Electronics_Item_066,Electronics,Brand_26,34736.39,22676.22,3.5
+1067,Fashion_Item_067,Fashion,Brand_24,650.38,329.23,4.6
+1068,Home_Kitchen_Item_068,Home & Kitchen,Brand_24,16846.46,11932.81,3.0
+1069,Electronics_Item_069,Electronics,Brand_26,10882.44,8322.05,4.2
+1070,Beauty_Item_070,Beauty,Brand_11,461.61,233.72,4.1
+1071,Fashion_Item_071,Fashion,Brand_11,3046.2,1553.52,3.8
+1072,Fashion_Item_072,Fashion,Brand_11,4500.89,2711.64,2.8
+1073,Sports_Item_073,Sports,Brand_16,8689.52,4339.54,2.9
+1074,Books_Item_074,Books,Brand_09,580.36,413.42,4.8
+1075,Beauty_Item_075,Beauty,Brand_27,3169.18,2110.9,4.6
+1076,Electronics_Item_076,Electronics,Brand_20,37875.03,27581.69,5.0
+1077,Fashion_Item_077,Fashion,Brand_04,512.84,344.75,4.1
+1078,Fashion_Item_078,Fashion,Brand_25,579.92,429.71,3.4
+1079,Fashion_Item_079,Fashion,Brand_01,2044.21,1434.31,2.9
+1080,Books_Item_080,Books,Brand_14,296.28,187.94,3.2
+1081,Beauty_Item_081,Beauty,Brand_15,2508.16,1856.52,5.0
+1082,Sports_Item_082,Sports,Brand_11,7065.04,5461.52,4.6
+1083,Electronics_Item_083,Electronics,Brand_30,11023.28,7648.66,4.8
+1084,Accessories_Item_084,Accessories,Brand_14,5938.51,4172.76,3.0
+1085,Electronics_Item_085,Electronics,Brand_01,20583.22,11514.9,3.4
+1086,Accessories_Item_086,Accessories,Brand_07,5122.73,3012.05,2.8
+1087,Fashion_Item_087,Fashion,Brand_28,1292.28,742.39,3.1
+1088,Accessories_Item_088,Accessories,Brand_27,4559.61,3155.72,4.4
+1089,Accessories_Item_089,Accessories,Brand_15,905.28,667.18,4.7
+1090,Sports_Item_090,Sports,Brand_11,9129.46,6879.73,3.1
+1091,Beauty_Item_091,Beauty,Brand_03,2884.77,1816.36,3.7
+1092,Books_Item_092,Books,Brand_11,764.5,572.8,4.3
+1093,Home_Kitchen_Item_093,Home & Kitchen,Brand_27,10676.23,5140.38,4.6
+1094,Sports_Item_094,Sports,Brand_25,9771.19,5154.25,3.8
+1095,Electronics_Item_095,Electronics,Brand_20,21582.98,11815.97,3.4
+1096,Fashion_Item_096,Fashion,Brand_20,4661.88,2588.49,3.2
+1097,Beauty_Item_097,Beauty,Brand_28,1469.05,979.85,3.4
+1098,Beauty_Item_098,Beauty,Brand_30,762.58,526.25,4.5
+1099,Beauty_Item_099,Beauty,Brand_13,1672.3,877.91,4.0
+1100,Books_Item_100,Books,Brand_06,692.89,537.45,4.0
+1101,Sports_Item_101,Sports,Brand_23,9972.46,7099.98,4.3
+1102,Accessories_Item_102,Accessories,Brand_08,3498.99,1904.21,4.5
+1103,Books_Item_103,Books,Brand_21,1613.55,957.59,3.9
+1104,Electronics_Item_104,Electronics,Brand_19,35013.77,20847.48,4.8
+1105,Home_Kitchen_Item_105,Home & Kitchen,Brand_16,10628.35,7239.89,3.9
+1106,Home_Kitchen_Item_106,Home & Kitchen,Brand_02,8774.69,6332.96,4.9
+1107,Books_Item_107,Books,Brand_09,1619.54,1168.42,3.4
+1108,Sports_Item_108,Sports,Brand_20,3024.78,1834.08,4.5
+1109,Fashion_Item_109,Fashion,Brand_29,1984.93,1076.11,3.6
+1110,Electronics_Item_110,Electronics,Brand_17,17078.25,8369.14,3.6
+1111,Electronics_Item_111,Electronics,Brand_21,18930.07,10794.29,4.4
+1112,Fashion_Item_112,Fashion,Brand_17,2058.89,1531.28,3.6
+1113,Beauty_Item_113,Beauty,Brand_14,908.54,486.63,4.6
+1114,Sports_Item_114,Sports,Brand_29,10886.66,8305.14,3.9
+1115,Fashion_Item_115,Fashion,Brand_14,3735.83,2711.16,4.8
+1116,Beauty_Item_116,Beauty,Brand_25,1546.9,1175.4,4.9
+1117,Accessories_Item_117,Accessories,Brand_12,5094.81,3098.2,4.8
+1118,Home_Kitchen_Item_118,Home & Kitchen,Brand_04,16898.68,9014.81,4.2
+1119,Fashion_Item_119,Fashion,Brand_14,1972.12,994.31,3.8
+1120,Fashion_Item_120,Fashion,Brand_29,3509.71,2583.74,3.4
+1121,Accessories_Item_121,Accessories,Brand_19,2912.66,1420.59,4.5
+1122,Accessories_Item_122,Accessories,Brand_19,2060.05,1295.39,2.9
+1123,Home_Kitchen_Item_123,Home & Kitchen,Brand_11,2903.91,1553.51,3.2
+1124,Home_Kitchen_Item_124,Home & Kitchen,Brand_29,13885.38,10699.57,4.5
+1125,Fashion_Item_125,Fashion,Brand_29,3024.03,1620.54,3.6
+1126,Sports_Item_126,Sports,Brand_13,9652.55,5729.84,4.2
+1127,Books_Item_127,Books,Brand_14,1292.64,757.67,3.6
+1128,Books_Item_128,Books,Brand_11,156.46,76.32,4.8
+1129,Home_Kitchen_Item_129,Home & Kitchen,Brand_09,6602.4,3723.87,3.7
+1130,Fashion_Item_130,Fashion,Brand_24,2150.07,1560.19,4.4
+1131,Sports_Item_131,Sports,Brand_02,8157.31,5944.88,4.3
+1132,Electronics_Item_132,Electronics,Brand_26,12818.37,9694.44,2.9
+1133,Fashion_Item_133,Fashion,Brand_23,3379.47,1746.66,4.7
+1134,Electronics_Item_134,Electronics,Brand_08,10437.78,8129.1,3.5
+1135,Electronics_Item_135,Electronics,Brand_18,11245.08,6430.97,3.7
+1136,Accessories_Item_136,Accessories,Brand_21,7173.42,5464.41,3.0
+1137,Fashion_Item_137,Fashion,Brand_14,3869.41,2661.72,3.1
+1138,Home_Kitchen_Item_138,Home & Kitchen,Brand_02,14155.63,8066.82,3.2
+1139,Fashion_Item_139,Fashion,Brand_10,4059.47,2800.17,3.5
+1140,Books_Item_140,Books,Brand_23,1030.07,776.73,4.0
+1141,Accessories_Item_141,Accessories,Brand_19,2388.83,1434.84,4.5
+1142,Electronics_Item_142,Electronics,Brand_13,19537.32,12282.44,4.8
+1143,Electronics_Item_143,Electronics,Brand_28,12248.57,7089.2,4.7
+1144,Home_Kitchen_Item_144,Home & Kitchen,Brand_27,2241.94,1403.53,4.8
+1145,Fashion_Item_145,Fashion,Brand_11,4526.1,3398.11,3.4
+1146,Fashion_Item_146,Fashion,Brand_22,5090.34,2874.31,4.5
+1147,Books_Item_147,Books,Brand_21,1027.3,537.64,3.2
+1148,Beauty_Item_148,Beauty,Brand_17,2897.2,1732.28,4.7
+1149,Home_Kitchen_Item_149,Home & Kitchen,Brand_01,14826.99,10506.23,3.9
+1150,Home_Kitchen_Item_150,Home & Kitchen,Brand_24,17497.12,13301.88,4.7
+1151,Home_Kitchen_Item_151,Home & Kitchen,Brand_11,16562.79,11078.25,4.3
+1152,Electronics_Item_152,Electronics,Brand_28,4936.21,3304.94,3.5
+1153,Beauty_Item_153,Beauty,Brand_04,772.3,401.06,3.6
+1154,Electronics_Item_154,Electronics,Brand_16,21566.24,14776.3,4.8
+1155,Electronics_Item_155,Electronics,Brand_28,12324.66,9248.96,4.8
+1156,Beauty_Item_156,Beauty,Brand_23,3342.32,2201.2,2.9
+1157,Fashion_Item_157,Fashion,Brand_30,4060.56,2189.0,4.0
+1158,Beauty_Item_158,Beauty,Brand_21,632.76,351.51,2.9
+1159,Beauty_Item_159,Beauty,Brand_23,3008.5,2109.55,3.4
+1160,Accessories_Item_160,Accessories,Brand_11,7221.75,5213.54,4.1
+1161,Electronics_Item_161,Electronics,Brand_15,25625.37,15323.11,3.3
+1162,Home_Kitchen_Item_162,Home & Kitchen,Brand_16,12698.72,6321.44,4.9
+1163,Fashion_Item_163,Fashion,Brand_05,5723.13,3574.02,4.9
+1164,Fashion_Item_164,Fashion,Brand_07,5772.15,3052.54,4.0
+1165,Beauty_Item_165,Beauty,Brand_19,1825.35,1007.16,3.2
+1166,Electronics_Item_166,Electronics,Brand_07,38963.41,29624.23,3.8
+1167,Books_Item_167,Books,Brand_05,1006.74,508.94,3.5
+1168,Beauty_Item_168,Beauty,Brand_07,1887.73,1161.41,4.3
+1169,Fashion_Item_169,Fashion,Brand_24,408.82,233.2,4.8
+1170,Sports_Item_170,Sports,Brand_15,9320.29,6847.23,3.4
+1171,Sports_Item_171,Sports,Brand_20,7941.19,5180.97,3.3
+1172,Books_Item_172,Books,Brand_20,494.32,364.58,4.6
+1173,Accessories_Item_173,Accessories,Brand_14,755.34,563.5,3.8
+1174,Fashion_Item_174,Fashion,Brand_26,1068.31,674.33,3.8
+1175,Fashion_Item_175,Fashion,Brand_24,1449.51,773.45,4.1
+1176,Books_Item_176,Books,Brand_01,593.13,394.19,4.5
+1177,Home_Kitchen_Item_177,Home & Kitchen,Brand_03,9574.83,5866.15,2.9
+1178,Accessories_Item_178,Accessories,Brand_21,390.76,250.91,3.4
+1179,Home_Kitchen_Item_179,Home & Kitchen,Brand_27,4425.61,3306.11,4.1
+1180,Electronics_Item_180,Electronics,Brand_23,26183.78,13330.23,3.8
+1181,Home_Kitchen_Item_181,Home & Kitchen,Brand_28,641.69,499.42,4.1
+1182,Sports_Item_182,Sports,Brand_13,5001.43,3718.5,3.8
+1183,Accessories_Item_183,Accessories,Brand_09,5519.46,2983.25,3.0
+1184,Fashion_Item_184,Fashion,Brand_23,5119.52,3747.14,3.8
+1185,Fashion_Item_185,Fashion,Brand_28,3215.04,2028.23,4.7
+1186,Fashion_Item_186,Fashion,Brand_11,5123.84,3291.88,4.4
+1187,Accessories_Item_187,Accessories,Brand_11,4708.52,2581.24,3.5
+1188,Fashion_Item_188,Fashion,Brand_24,4119.18,3071.18,3.4
+1189,Fashion_Item_189,Fashion,Brand_10,5720.27,3897.03,4.6
+1190,Fashion_Item_190,Fashion,Brand_05,4193.63,3139.02,2.8
+1191,Home_Kitchen_Item_191,Home & Kitchen,Brand_23,17993.68,9160.85,4.1
+1192,Electronics_Item_192,Electronics,Brand_15,40437.92,29689.16,4.6
+1193,Electronics_Item_193,Electronics,Brand_15,41927.93,21729.91,2.8
+1194,Electronics_Item_194,Electronics,Brand_09,15303.1,8353.94,2.9
+1195,Fashion_Item_195,Fashion,Brand_10,3905.78,2266.32,3.4
+1196,Beauty_Item_196,Beauty,Brand_12,2719.79,1717.91,2.9
+1197,Accessories_Item_197,Accessories,Brand_05,7823.36,6082.57,3.7
+1198,Home_Kitchen_Item_198,Home & Kitchen,Brand_18,17739.36,13143.82,3.7
+1199,Beauty_Item_199,Beauty,Brand_27,1920.99,1040.76,2.8
+1200,Fashion_Item_200,Fashion,Brand_05,5398.23,2801.32,4.9
+1201,Sports_Item_201,Sports,Brand_29,6016.95,4021.83,4.4
+1202,Beauty_Item_202,Beauty,Brand_13,2859.98,2151.11,4.6
+1203,Accessories_Item_203,Accessories,Brand_19,2894.91,2240.97,3.5
+1204,Beauty_Item_204,Beauty,Brand_17,1675.01,895.6,4.8
+1205,Electronics_Item_205,Electronics,Brand_10,6325.42,3495.6,3.3
+1206,Home_Kitchen_Item_206,Home & Kitchen,Brand_13,13840.52,7810.35,3.5
+1207,Sports_Item_207,Sports,Brand_20,11050.95,8036.53,3.5
+1208,Home_Kitchen_Item_208,Home & Kitchen,Brand_03,353.3,259.6,4.0
+1209,Beauty_Item_209,Beauty,Brand_06,3222.46,1927.12,4.2
+1210,Fashion_Item_210,Fashion,Brand_10,2407.62,1789.18,3.2
+1211,Electronics_Item_211,Electronics,Brand_21,30387.76,16998.37,3.5
+1212,Books_Item_212,Books,Brand_09,768.39,497.79,4.2
+1213,Home_Kitchen_Item_213,Home & Kitchen,Brand_15,7841.68,5052.57,4.0
+1214,Electronics_Item_214,Electronics,Brand_02,32574.89,16022.75,3.7
+1215,Electronics_Item_215,Electronics,Brand_24,18246.25,13735.73,3.3
+1216,Electronics_Item_216,Electronics,Brand_11,20549.36,13469.96,3.4
+1217,Home_Kitchen_Item_217,Home & Kitchen,Brand_28,641.95,474.01,4.7
+1218,Sports_Item_218,Sports,Brand_11,2343.89,1757.03,4.9
+1219,Sports_Item_219,Sports,Brand_06,8227.75,4152.99,4.6
+1220,Fashion_Item_220,Fashion,Brand_08,5796.63,4407.39,3.6
+1221,Fashion_Item_221,Fashion,Brand_12,829.58,542.97,3.2
+1222,Beauty_Item_222,Beauty,Brand_22,1595.97,1182.99,4.8
+1223,Fashion_Item_223,Fashion,Brand_22,3935.48,2236.16,3.9
+1224,Fashion_Item_224,Fashion,Brand_26,2471.88,1743.55,3.2
+1225,Books_Item_225,Books,Brand_11,304.97,186.32,3.0
+1226,Electronics_Item_226,Electronics,Brand_21,2555.44,1917.51,4.6
+1227,Home_Kitchen_Item_227,Home & Kitchen,Brand_11,10679.37,5985.37,4.3
+1228,Home_Kitchen_Item_228,Home & Kitchen,Brand_04,15428.67,8214.63,4.2
+1229,Home_Kitchen_Item_229,Home & Kitchen,Brand_10,15958.3,9937.73,3.5
+1230,Sports_Item_230,Sports,Brand_25,3396.08,2507.24,3.9
+1231,Home_Kitchen_Item_231,Home & Kitchen,Brand_26,898.89,661.88,4.4
+1232,Beauty_Item_232,Beauty,Brand_17,368.6,212.28,3.2
+1233,Electronics_Item_233,Electronics,Brand_06,23390.12,11386.21,4.0
+1234,Beauty_Item_234,Beauty,Brand_22,850.3,443.3,3.9
+1235,Fashion_Item_235,Fashion,Brand_15,511.16,346.09,3.1
+1236,Fashion_Item_236,Fashion,Brand_28,5447.03,2991.57,3.4
+1237,Fashion_Item_237,Fashion,Brand_04,3353.8,2533.91,3.9
+1238,Beauty_Item_238,Beauty,Brand_30,2407.27,1443.02,3.6
+1239,Beauty_Item_239,Beauty,Brand_04,2149.31,1442.75,4.3
+1240,Sports_Item_240,Sports,Brand_30,4906.37,3250.28,4.1
+1241,Sports_Item_241,Sports,Brand_01,6115.67,3879.83,4.9
+1242,Electronics_Item_242,Electronics,Brand_24,30927.48,15825.1,4.0
+1243,Fashion_Item_243,Fashion,Brand_16,5998.76,3085.57,4.0
+1244,Books_Item_244,Books,Brand_03,1074.76,674.7,3.1
+1245,Electronics_Item_245,Electronics,Brand_23,31311.37,16170.94,4.1
+1246,Fashion_Item_246,Fashion,Brand_13,2826.01,1440.34,3.5
+1247,Books_Item_247,Books,Brand_17,297.29,153.78,3.2
+1248,Home_Kitchen_Item_248,Home & Kitchen,Brand_05,11198.36,7505.12,3.8
+1249,Home_Kitchen_Item_249,Home & Kitchen,Brand_19,17174.78,9458.8,3.1
+1250,Electronics_Item_250,Electronics,Brand_10,37234.71,24544.59,3.6
+1251,Electronics_Item_251,Electronics,Brand_27,20208.53,12010.77,3.1
+1252,Beauty_Item_252,Beauty,Brand_20,1767.95,920.75,4.7
+1253,Home_Kitchen_Item_253,Home & Kitchen,Brand_07,5137.9,3813.08,3.5
+1254,Electronics_Item_254,Electronics,Brand_18,18228.0,9246.51,4.4
+1255,Fashion_Item_255,Fashion,Brand_12,2915.3,1632.62,4.9
+1256,Beauty_Item_256,Beauty,Brand_06,1619.24,911.33,3.4
+1257,Fashion_Item_257,Fashion,Brand_01,5770.83,2978.52,3.4
+1258,Accessories_Item_258,Accessories,Brand_01,1873.92,1340.08,3.7
+1259,Books_Item_259,Books,Brand_27,365.59,232.14,3.8
+1260,Sports_Item_260,Sports,Brand_20,9769.68,7426.79,2.8
+1261,Beauty_Item_261,Beauty,Brand_23,2657.92,1759.28,4.3
+1262,Beauty_Item_262,Beauty,Brand_09,226.3,132.65,3.8
+1263,Accessories_Item_263,Accessories,Brand_11,3652.29,2810.21,4.5
+1264,Accessories_Item_264,Accessories,Brand_22,6710.83,5038.58,4.0
+1265,Home_Kitchen_Item_265,Home & Kitchen,Brand_15,11297.25,6103.68,3.0
+1266,Fashion_Item_266,Fashion,Brand_02,560.61,276.96,4.8
+1267,Electronics_Item_267,Electronics,Brand_03,26970.05,21008.34,3.0
+1268,Home_Kitchen_Item_268,Home & Kitchen,Brand_07,17847.64,9790.12,3.6
+1269,Home_Kitchen_Item_269,Home & Kitchen,Brand_03,8252.16,4819.19,4.6
+1270,Fashion_Item_270,Fashion,Brand_18,1367.21,1015.86,4.7
+1271,Fashion_Item_271,Fashion,Brand_18,3818.83,2070.38,4.1
+1272,Home_Kitchen_Item_272,Home & Kitchen,Brand_02,13285.84,9455.44,3.5
+1273,Fashion_Item_273,Fashion,Brand_29,1084.83,571.72,3.4
+1274,Home_Kitchen_Item_274,Home & Kitchen,Brand_24,16030.04,8739.08,4.9
+1275,Home_Kitchen_Item_275,Home & Kitchen,Brand_01,10800.39,7210.28,4.4
+1276,Electronics_Item_276,Electronics,Brand_11,1633.34,841.11,3.3
+1277,Electronics_Item_277,Electronics,Brand_14,35303.09,17288.96,2.8
+1278,Home_Kitchen_Item_278,Home & Kitchen,Brand_11,9971.67,7251.66,4.8
+1279,Beauty_Item_279,Beauty,Brand_01,1415.78,844.49,3.5
+1280,Beauty_Item_280,Beauty,Brand_10,3318.28,1605.23,3.4
+1281,Fashion_Item_281,Fashion,Brand_07,5511.45,2686.19,3.8
+1282,Home_Kitchen_Item_282,Home & Kitchen,Brand_02,4176.53,2740.31,3.7
+1283,Fashion_Item_283,Fashion,Brand_10,298.17,197.4,3.4
+1284,Electronics_Item_284,Electronics,Brand_03,26629.64,19963.22,4.5
+1285,Electronics_Item_285,Electronics,Brand_30,17212.46,10526.48,3.4
+1286,Fashion_Item_286,Fashion,Brand_28,1500.69,828.88,4.3
+1287,Fashion_Item_287,Fashion,Brand_07,4574.56,2516.55,3.4
+1288,Sports_Item_288,Sports,Brand_25,10265.83,7258.66,3.8
+1289,Fashion_Item_289,Fashion,Brand_30,1567.29,935.69,4.0
+1290,Books_Item_290,Books,Brand_20,1681.38,951.78,3.6
+1291,Beauty_Item_291,Beauty,Brand_25,1314.62,934.55,3.7
+1292,Fashion_Item_292,Fashion,Brand_28,2117.4,1230.22,3.7
+1293,Home_Kitchen_Item_293,Home & Kitchen,Brand_12,17518.99,8883.83,4.7
+1294,Accessories_Item_294,Accessories,Brand_01,3464.61,2398.27,4.9
+1295,Fashion_Item_295,Fashion,Brand_15,5649.99,2961.44,2.8
+1296,Beauty_Item_296,Beauty,Brand_06,300.9,169.41,4.2
+1297,Sports_Item_297,Sports,Brand_21,5325.33,3524.46,3.5
+1298,Electronics_Item_298,Electronics,Brand_25,4393.18,2156.56,4.0
+1299,Electronics_Item_299,Electronics,Brand_13,1710.17,888.08,3.8
+1300,Electronics_Item_300,Electronics,Brand_22,36625.38,22829.73,2.9
+1301,Beauty_Item_301,Beauty,Brand_28,3114.6,2110.92,4.6
+1302,Fashion_Item_302,Fashion,Brand_02,1729.91,1235.45,4.4
+1303,Home_Kitchen_Item_303,Home & Kitchen,Brand_07,5597.83,3390.18,4.2
+1304,Beauty_Item_304,Beauty,Brand_29,3153.34,1884.08,3.5
+1305,Fashion_Item_305,Fashion,Brand_19,4877.75,3786.84,4.0
+1306,Sports_Item_306,Sports,Brand_24,5438.1,3826.21,3.7
+1307,Fashion_Item_307,Fashion,Brand_13,4380.89,2526.59,4.6
+1308,Electronics_Item_308,Electronics,Brand_27,43025.79,28367.04,4.8
+1309,Beauty_Item_309,Beauty,Brand_04,2130.53,1050.88,4.5
+1310,Books_Item_310,Books,Brand_15,1454.52,707.04,3.9
+1311,Beauty_Item_311,Beauty,Brand_29,2058.7,1077.62,4.2
+1312,Accessories_Item_312,Accessories,Brand_18,245.06,159.56,3.2
+1313,Fashion_Item_313,Fashion,Brand_26,4972.88,3218.93,4.8
+1314,Accessories_Item_314,Accessories,Brand_20,469.0,295.86,2.9
+1315,Beauty_Item_315,Beauty,Brand_30,235.09,173.18,3.0
+1316,Home_Kitchen_Item_316,Home & Kitchen,Brand_03,10892.63,7050.68,5.0
+1317,Electronics_Item_317,Electronics,Brand_13,27439.08,14897.55,4.9
+1318,Books_Item_318,Books,Brand_05,345.96,202.28,4.2
+1319,Home_Kitchen_Item_319,Home & Kitchen,Brand_28,2785.66,2031.54,3.2
+1320,Accessories_Item_320,Accessories,Brand_10,7935.49,3818.85,3.1
+1321,Fashion_Item_321,Fashion,Brand_30,4964.93,2551.09,3.7
+1322,Fashion_Item_322,Fashion,Brand_02,5380.06,3371.17,4.2
+1323,Fashion_Item_323,Fashion,Brand_01,4301.72,2509.53,2.9
+1324,Accessories_Item_324,Accessories,Brand_05,2659.69,1476.33,3.2
+1325,Sports_Item_325,Sports,Brand_22,4850.54,3401.94,2.8
+1326,Fashion_Item_326,Fashion,Brand_12,2541.48,1225.33,3.3
+1327,Fashion_Item_327,Fashion,Brand_13,2940.47,1601.59,4.8
+1328,Sports_Item_328,Sports,Brand_24,5331.37,3655.41,4.0
+1329,Home_Kitchen_Item_329,Home & Kitchen,Brand_25,8448.97,6576.27,4.2
+1330,Electronics_Item_330,Electronics,Brand_16,20091.85,15398.3,2.8
+1331,Electronics_Item_331,Electronics,Brand_27,21602.13,14739.02,3.1
+1332,Beauty_Item_332,Beauty,Brand_23,1260.26,645.2,4.8
+1333,Accessories_Item_333,Accessories,Brand_24,5790.75,4315.22,2.9
+1334,Fashion_Item_334,Fashion,Brand_18,1650.28,1201.78,3.9
+1335,Books_Item_335,Books,Brand_18,201.33,117.94,3.2
+1336,Home_Kitchen_Item_336,Home & Kitchen,Brand_21,3939.57,2850.4,2.9
+1337,Home_Kitchen_Item_337,Home & Kitchen,Brand_29,10511.16,7884.7,3.6
+1338,Electronics_Item_338,Electronics,Brand_13,34790.71,24293.04,3.6
+1339,Electronics_Item_339,Electronics,Brand_21,21742.94,13558.36,3.3
+1340,Electronics_Item_340,Electronics,Brand_15,21395.02,14274.96,4.7
+1341,Electronics_Item_341,Electronics,Brand_09,7981.73,5184.31,4.9
+1342,Fashion_Item_342,Fashion,Brand_25,4684.68,2721.06,3.6
+1343,Fashion_Item_343,Fashion,Brand_19,2211.34,1232.1,4.5
+1344,Accessories_Item_344,Accessories,Brand_20,1718.65,834.57,4.5
+1345,Fashion_Item_345,Fashion,Brand_13,490.12,358.1,3.4
+1346,Fashion_Item_346,Fashion,Brand_15,2428.15,1231.73,3.3
+1347,Sports_Item_347,Sports,Brand_15,5623.94,3294.58,3.5
+1348,Fashion_Item_348,Fashion,Brand_11,1498.26,862.93,3.2
+1349,Beauty_Item_349,Beauty,Brand_11,2501.22,1787.36,2.8
+1350,Electronics_Item_350,Electronics,Brand_22,20984.31,10412.35,3.3
+1351,Beauty_Item_351,Beauty,Brand_24,2956.8,1924.53,3.5
+1352,Fashion_Item_352,Fashion,Brand_11,4983.1,2503.2,4.4
+1353,Accessories_Item_353,Accessories,Brand_04,7694.95,4793.45,3.6
+1354,Home_Kitchen_Item_354,Home & Kitchen,Brand_25,8034.29,5819.93,4.8
+1355,Beauty_Item_355,Beauty,Brand_20,3428.24,2409.8,2.9
+1356,Electronics_Item_356,Electronics,Brand_06,43068.98,28178.26,3.6
+1357,Home_Kitchen_Item_357,Home & Kitchen,Brand_21,6572.07,3905.55,4.8
+1358,Home_Kitchen_Item_358,Home & Kitchen,Brand_18,10045.48,4938.77,3.9
+1359,Accessories_Item_359,Accessories,Brand_11,5857.89,3149.53,3.9
+1360,Electronics_Item_360,Electronics,Brand_29,33260.53,16545.87,3.5
+1361,Home_Kitchen_Item_361,Home & Kitchen,Brand_09,344.57,209.95,4.3
+1362,Sports_Item_362,Sports,Brand_29,829.84,601.18,3.2
+1363,Accessories_Item_363,Accessories,Brand_26,1064.08,592.14,3.7
+1364,Home_Kitchen_Item_364,Home & Kitchen,Brand_27,17349.43,11127.66,4.3
+1365,Home_Kitchen_Item_365,Home & Kitchen,Brand_24,14643.79,7679.34,4.2
+1366,Fashion_Item_366,Fashion,Brand_11,282.38,146.0,4.8
+1367,Fashion_Item_367,Fashion,Brand_20,1002.44,557.26,3.2
+1368,Books_Item_368,Books,Brand_18,1403.08,897.67,3.8
+1369,Home_Kitchen_Item_369,Home & Kitchen,Brand_12,11236.21,8283.04,3.6
+1370,Home_Kitchen_Item_370,Home & Kitchen,Brand_10,11155.62,5481.71,3.1
+1371,Beauty_Item_371,Beauty,Brand_05,3382.65,1821.56,4.3
+1372,Beauty_Item_372,Beauty,Brand_09,2481.54,1206.98,4.4
+1373,Beauty_Item_373,Beauty,Brand_22,2017.35,1540.14,4.1
+1374,Home_Kitchen_Item_374,Home & Kitchen,Brand_01,14562.67,9409.8,2.8
+1375,Accessories_Item_375,Accessories,Brand_13,5082.66,3467.45,3.9
+1376,Beauty_Item_376,Beauty,Brand_03,2995.06,1675.37,3.6
+1377,Electronics_Item_377,Electronics,Brand_17,3870.8,2552.01,4.6
+1378,Beauty_Item_378,Beauty,Brand_14,3267.67,1705.78,4.2
+1379,Electronics_Item_379,Electronics,Brand_07,5271.15,2855.6,3.6
+1380,Sports_Item_380,Sports,Brand_02,11996.61,7576.25,4.8
+1381,Fashion_Item_381,Fashion,Brand_11,1024.17,760.05,4.3
+1382,Beauty_Item_382,Beauty,Brand_12,307.68,171.4,4.0
+1383,Electronics_Item_383,Electronics,Brand_24,30468.48,23685.41,4.1
+1384,Home_Kitchen_Item_384,Home & Kitchen,Brand_26,13964.04,8181.34,3.9
+1385,Electronics_Item_385,Electronics,Brand_20,16058.0,9022.17,4.8
+1386,Books_Item_386,Books,Brand_17,1315.17,901.67,4.3
+1387,Beauty_Item_387,Beauty,Brand_28,1681.83,862.93,4.3
+1388,Fashion_Item_388,Fashion,Brand_24,540.29,348.34,2.9
+1389,Accessories_Item_389,Accessories,Brand_13,2798.97,1934.04,3.0
+1390,Home_Kitchen_Item_390,Home & Kitchen,Brand_06,5125.31,2586.28,3.5
+1391,Fashion_Item_391,Fashion,Brand_24,5918.04,3535.0,4.9
+1392,Electronics_Item_392,Electronics,Brand_14,2033.53,1021.46,4.4
+1393,Books_Item_393,Books,Brand_06,862.68,449.03,3.3
+1394,Fashion_Item_394,Fashion,Brand_06,3847.41,2323.38,4.4
+1395,Accessories_Item_395,Accessories,Brand_28,7508.58,4191.13,3.8
+1396,Accessories_Item_396,Accessories,Brand_12,6682.26,3765.88,3.9
+1397,Home_Kitchen_Item_397,Home & Kitchen,Brand_29,6178.87,3374.24,4.6
+1398,Fashion_Item_398,Fashion,Brand_19,5775.82,4137.55,3.8
+1399,Beauty_Item_399,Beauty,Brand_01,436.54,225.74,4.9
+1400,Beauty_Item_400,Beauty,Brand_13,1545.38,889.29,3.3
+1401,Accessories_Item_401,Accessories,Brand_22,5783.2,2985.12,4.5
+1402,Sports_Item_402,Sports,Brand_07,3920.99,2672.17,5.0
+1403,Home_Kitchen_Item_403,Home & Kitchen,Brand_19,14732.03,10601.3,4.6
+1404,Electronics_Item_404,Electronics,Brand_02,35337.59,18027.38,4.7
+1405,Accessories_Item_405,Accessories,Brand_02,7602.41,5124.31,4.9
+1406,Accessories_Item_406,Accessories,Brand_03,7700.21,3871.87,3.2
+1407,Home_Kitchen_Item_407,Home & Kitchen,Brand_06,3984.28,2186.57,2.8
+1408,Fashion_Item_408,Fashion,Brand_14,3240.15,2408.06,4.9
+1409,Home_Kitchen_Item_409,Home & Kitchen,Brand_12,10330.77,6426.8,4.0
+1410,Fashion_Item_410,Fashion,Brand_04,2169.69,1267.23,3.2
+1411,Electronics_Item_411,Electronics,Brand_27,42727.82,30420.55,3.2
+1412,Accessories_Item_412,Accessories,Brand_13,750.87,448.56,4.5
+1413,Accessories_Item_413,Accessories,Brand_27,6697.69,3512.2,2.9
+1414,Home_Kitchen_Item_414,Home & Kitchen,Brand_11,11328.49,7221.15,3.5
+1415,Home_Kitchen_Item_415,Home & Kitchen,Brand_29,15014.77,9015.02,4.2
+1416,Fashion_Item_416,Fashion,Brand_20,1757.58,1279.89,4.9
+1417,Books_Item_417,Books,Brand_04,846.18,509.02,4.0
+1418,Accessories_Item_418,Accessories,Brand_04,557.69,426.07,4.9
+1419,Home_Kitchen_Item_419,Home & Kitchen,Brand_24,11709.9,5689.84,5.0
+1420,Fashion_Item_420,Fashion,Brand_08,5315.59,3241.73,4.5
+1421,Books_Item_421,Books,Brand_10,171.65,107.88,3.5
+1422,Home_Kitchen_Item_422,Home & Kitchen,Brand_04,14540.89,10888.86,3.5
+1423,Home_Kitchen_Item_423,Home & Kitchen,Brand_08,8706.32,5766.7,3.2
+1424,Electronics_Item_424,Electronics,Brand_21,30830.55,20784.4,2.9
+1425,Books_Item_425,Books,Brand_08,732.91,424.77,3.9
+1426,Home_Kitchen_Item_426,Home & Kitchen,Brand_27,1330.94,866.77,4.4
+1427,Accessories_Item_427,Accessories,Brand_20,2173.36,1409.49,4.3
+1428,Electronics_Item_428,Electronics,Brand_18,24820.56,18373.53,4.0
+1429,Beauty_Item_429,Beauty,Brand_30,248.94,154.59,4.5
+1430,Fashion_Item_430,Fashion,Brand_16,4865.31,2734.78,4.1
+1431,Electronics_Item_431,Electronics,Brand_16,11337.51,8676.02,3.7
+1432,Home_Kitchen_Item_432,Home & Kitchen,Brand_22,4543.55,3370.85,4.8
+1433,Accessories_Item_433,Accessories,Brand_27,3296.67,2444.05,3.1
+1434,Accessories_Item_434,Accessories,Brand_20,1069.25,674.15,3.4
+1435,Accessories_Item_435,Accessories,Brand_17,2244.31,1379.44,4.5
+1436,Sports_Item_436,Sports,Brand_14,6145.93,4348.93,4.5
+1437,Fashion_Item_437,Fashion,Brand_11,4424.31,2449.79,4.0
+1438,Sports_Item_438,Sports,Brand_07,11392.94,7467.77,4.4
+1439,Books_Item_439,Books,Brand_12,639.69,362.25,4.3
+1440,Electronics_Item_440,Electronics,Brand_17,26593.05,18068.87,3.5
+1441,Home_Kitchen_Item_441,Home & Kitchen,Brand_15,15601.87,9813.95,3.1
+1442,Home_Kitchen_Item_442,Home & Kitchen,Brand_30,6682.77,3287.97,2.9
+1443,Beauty_Item_443,Beauty,Brand_03,549.75,362.6,3.8
+1444,Accessories_Item_444,Accessories,Brand_23,2629.82,1935.11,3.5
+1445,Accessories_Item_445,Accessories,Brand_17,383.79,205.49,4.8
+1446,Books_Item_446,Books,Brand_27,1037.05,566.4,4.3
+1447,Fashion_Item_447,Fashion,Brand_13,5900.5,4163.93,3.5
+1448,Fashion_Item_448,Fashion,Brand_10,309.35,218.34,4.3
+1449,Electronics_Item_449,Electronics,Brand_20,33810.25,19498.34,3.9
+1450,Home_Kitchen_Item_450,Home & Kitchen,Brand_22,7566.42,4650.37,4.8
+1451,Electronics_Item_451,Electronics,Brand_18,34109.42,19339.32,3.8
+1452,Fashion_Item_452,Fashion,Brand_28,2523.97,1237.44,3.7
+1453,Electronics_Item_453,Electronics,Brand_08,33625.59,21550.01,4.2
+1454,Beauty_Item_454,Beauty,Brand_19,1051.77,681.44,3.0
+1455,Beauty_Item_455,Beauty,Brand_15,3354.91,1963.72,2.9
+1456,Home_Kitchen_Item_456,Home & Kitchen,Brand_05,4130.56,2961.58,3.1
+1457,Fashion_Item_457,Fashion,Brand_15,4169.89,3237.59,3.7
+1458,Accessories_Item_458,Accessories,Brand_12,1464.05,889.34,3.7
+1459,Electronics_Item_459,Electronics,Brand_14,25190.34,13193.87,3.2
+1460,Fashion_Item_460,Fashion,Brand_19,1390.26,848.31,3.3
+1461,Fashion_Item_461,Fashion,Brand_25,2391.5,1744.62,3.9
+1462,Home_Kitchen_Item_462,Home & Kitchen,Brand_09,6893.75,3678.59,4.3
+1463,Home_Kitchen_Item_463,Home & Kitchen,Brand_09,2530.33,1582.0,4.2
+1464,Fashion_Item_464,Fashion,Brand_22,3837.65,2543.12,4.3
+1465,Accessories_Item_465,Accessories,Brand_09,6463.92,3869.96,4.0
+1466,Sports_Item_466,Sports,Brand_06,6137.58,3596.57,5.0
+1467,Fashion_Item_467,Fashion,Brand_21,4422.09,2421.31,3.9
+1468,Electronics_Item_468,Electronics,Brand_06,813.74,522.58,3.5
+1469,Fashion_Item_469,Fashion,Brand_27,3241.85,2391.43,4.2
+1470,Fashion_Item_470,Fashion,Brand_30,1422.15,983.58,3.1
+1471,Fashion_Item_471,Fashion,Brand_09,5149.67,4002.17,4.7
+1472,Books_Item_472,Books,Brand_11,246.37,140.75,2.9
+1473,Electronics_Item_473,Electronics,Brand_11,5338.19,2911.68,4.7
+1474,Fashion_Item_474,Fashion,Brand_23,2009.09,1081.23,4.5
+1475,Fashion_Item_475,Fashion,Brand_26,919.04,688.61,3.6
+1476,Books_Item_476,Books,Brand_03,1281.11,843.49,4.2
+1477,Electronics_Item_477,Electronics,Brand_09,18431.32,10734.79,3.9
+1478,Accessories_Item_478,Accessories,Brand_11,7728.87,5882.87,2.9
+1479,Accessories_Item_479,Accessories,Brand_11,4202.2,3262.19,4.6
+1480,Books_Item_480,Books,Brand_15,1759.42,883.09,3.4
+1481,Sports_Item_481,Sports,Brand_30,6301.74,3353.26,3.3
+1482,Beauty_Item_482,Beauty,Brand_16,3155.17,2099.49,4.3
+1483,Fashion_Item_483,Fashion,Brand_07,4733.34,3625.26,3.1
+1484,Electronics_Item_484,Electronics,Brand_23,4509.4,2633.98,3.0
+1485,Electronics_Item_485,Electronics,Brand_17,17156.26,12285.7,3.6
+1486,Sports_Item_486,Sports,Brand_19,3126.88,1811.23,4.9
+1487,Sports_Item_487,Sports,Brand_01,2959.8,1917.5,4.3
+1488,Fashion_Item_488,Fashion,Brand_14,3789.64,2562.42,3.9
+1489,Books_Item_489,Books,Brand_30,1594.19,823.58,3.4
+1490,Beauty_Item_490,Beauty,Brand_12,3406.01,1885.59,4.8
+1491,Home_Kitchen_Item_491,Home & Kitchen,Brand_15,9357.84,4637.25,3.1
+1492,Accessories_Item_492,Accessories,Brand_27,6065.98,3144.93,3.4
+1493,Accessories_Item_493,Accessories,Brand_26,1578.59,866.01,3.8
+1494,Sports_Item_494,Sports,Brand_11,4853.72,3020.35,4.3
+1495,Accessories_Item_495,Accessories,Brand_27,6801.07,4343.96,4.9
+1496,Beauty_Item_496,Beauty,Brand_16,847.87,504.03,3.1
+1497,Fashion_Item_497,Fashion,Brand_26,5719.0,3770.41,4.2
+1498,Sports_Item_498,Sports,Brand_07,1186.12,836.0,4.9
+1499,Electronics_Item_499,Electronics,Brand_27,20204.94,10454.18,5.0
+1500,Electronics_Item_500,Electronics,Brand_03,14680.92,9264.14,4.5
+1501,Home_Kitchen_Item_501,Home & Kitchen,Brand_27,16438.95,10985.17,4.8
+1502,Electronics_Item_502,Electronics,Brand_02,39523.51,27179.36,3.0
+1503,Home_Kitchen_Item_503,Home & Kitchen,Brand_30,10122.03,5724.0,3.2
+1504,Beauty_Item_504,Beauty,Brand_24,2184.93,1101.05,3.9
+1505,Fashion_Item_505,Fashion,Brand_17,2950.02,1768.25,4.8
+1506,Fashion_Item_506,Fashion,Brand_12,5524.16,3873.34,3.3
+1507,Home_Kitchen_Item_507,Home & Kitchen,Brand_30,16678.36,11526.45,3.7
+1508,Home_Kitchen_Item_508,Home & Kitchen,Brand_12,7420.2,5380.25,3.9
+1509,Beauty_Item_509,Beauty,Brand_09,2408.11,1255.3,3.7
+1510,Electronics_Item_510,Electronics,Brand_27,21760.88,14898.93,4.4
+1511,Electronics_Item_511,Electronics,Brand_15,7962.07,4192.07,3.7
+1512,Electronics_Item_512,Electronics,Brand_16,39763.78,28774.15,2.8
+1513,Fashion_Item_513,Fashion,Brand_01,1785.99,1305.01,3.9
+1514,Accessories_Item_514,Accessories,Brand_08,3625.08,2449.48,3.8
+1515,Accessories_Item_515,Accessories,Brand_26,3565.67,2653.16,4.3
+1516,Fashion_Item_516,Fashion,Brand_18,1254.47,729.17,2.8
+1517,Sports_Item_517,Sports,Brand_04,3658.14,2061.27,3.2
+1518,Fashion_Item_518,Fashion,Brand_20,980.04,585.94,2.9
+1519,Electronics_Item_519,Electronics,Brand_12,31760.67,19919.41,3.7
+1520,Fashion_Item_520,Fashion,Brand_05,4506.53,2446.06,3.5
+1521,Accessories_Item_521,Accessories,Brand_07,5688.05,4057.5,5.0
+1522,Fashion_Item_522,Fashion,Brand_20,2284.28,1449.25,3.5
+1523,Home_Kitchen_Item_523,Home & Kitchen,Brand_28,10059.12,7286.91,4.0
+1524,Home_Kitchen_Item_524,Home & Kitchen,Brand_12,7036.93,3743.48,4.4
+1525,Fashion_Item_525,Fashion,Brand_04,1313.39,754.5,4.0
+1526,Electronics_Item_526,Electronics,Brand_06,22453.66,14521.46,3.9
+1527,Books_Item_527,Books,Brand_08,593.46,365.83,4.7
+1528,Beauty_Item_528,Beauty,Brand_12,3401.52,1736.15,3.7
+1529,Fashion_Item_529,Fashion,Brand_21,417.1,271.32,4.6
+1530,Accessories_Item_530,Accessories,Brand_16,7670.9,5880.44,4.6
+1531,Beauty_Item_531,Beauty,Brand_17,1620.48,1209.45,4.6
+1532,Fashion_Item_532,Fashion,Brand_11,1723.68,1149.78,4.1
+1533,Accessories_Item_533,Accessories,Brand_30,1075.74,564.56,4.3
+1534,Accessories_Item_534,Accessories,Brand_13,3439.58,2662.27,3.1
+1535,Books_Item_535,Books,Brand_26,1470.79,889.09,2.9
+1536,Beauty_Item_536,Beauty,Brand_07,477.0,320.31,2.8
+1537,Electronics_Item_537,Electronics,Brand_08,3150.96,2093.1,4.4
+1538,Home_Kitchen_Item_538,Home & Kitchen,Brand_20,8252.98,4512.57,4.3
+1539,Sports_Item_539,Sports,Brand_18,7916.56,5675.99,3.4
+1540,Accessories_Item_540,Accessories,Brand_21,297.42,196.33,3.9
+1541,Electronics_Item_541,Electronics,Brand_08,42368.23,31167.47,3.8
+1542,Home_Kitchen_Item_542,Home & Kitchen,Brand_29,5847.68,3993.83,3.2
+1543,Fashion_Item_543,Fashion,Brand_01,551.09,312.99,2.9
+1544,Home_Kitchen_Item_544,Home & Kitchen,Brand_26,8221.42,5974.88,3.0
+1545,Fashion_Item_545,Fashion,Brand_14,1582.42,1183.22,3.3
+1546,Fashion_Item_546,Fashion,Brand_24,5663.59,2911.52,4.9
+1547,Fashion_Item_547,Fashion,Brand_09,3194.76,2360.31,3.1
+1548,Home_Kitchen_Item_548,Home & Kitchen,Brand_28,5572.62,3229.17,3.5
+1549,Home_Kitchen_Item_549,Home & Kitchen,Brand_30,8039.48,5596.74,3.4
+1550,Electronics_Item_550,Electronics,Brand_18,32028.33,20821.61,4.6
+1551,Sports_Item_551,Sports,Brand_16,2957.88,1946.81,4.2
+1552,Electronics_Item_552,Electronics,Brand_25,28916.71,21038.86,3.3
+1553,Beauty_Item_553,Beauty,Brand_05,1539.52,961.29,4.4
+1554,Fashion_Item_554,Fashion,Brand_20,3394.66,2140.17,4.1
+1555,Fashion_Item_555,Fashion,Brand_29,1006.74,718.06,4.7
+1556,Electronics_Item_556,Electronics,Brand_17,7727.68,4606.64,3.1
+1557,Accessories_Item_557,Accessories,Brand_29,4818.05,3083.52,4.2
+1558,Accessories_Item_558,Accessories,Brand_18,5540.28,3372.73,2.8
+1559,Home_Kitchen_Item_559,Home & Kitchen,Brand_19,472.95,363.23,3.2
+1560,Books_Item_560,Books,Brand_12,352.77,272.49,3.8
+1561,Fashion_Item_561,Fashion,Brand_17,1364.73,968.37,4.0
+1562,Accessories_Item_562,Accessories,Brand_15,7253.73,4147.92,4.2
+1563,Accessories_Item_563,Accessories,Brand_13,7670.38,4951.44,3.9
+1564,Fashion_Item_564,Fashion,Brand_12,396.53,246.31,3.1
+1565,Home_Kitchen_Item_565,Home & Kitchen,Brand_26,15071.47,11388.63,4.0
+1566,Home_Kitchen_Item_566,Home & Kitchen,Brand_21,12680.58,9582.66,4.3
+1567,Beauty_Item_567,Beauty,Brand_25,1291.36,907.47,4.2
+1568,Sports_Item_568,Sports,Brand_21,750.8,390.61,4.3
+1569,Sports_Item_569,Sports,Brand_16,1870.27,1317.66,4.3
+1570,Home_Kitchen_Item_570,Home & Kitchen,Brand_19,2108.77,1023.0,3.5
+1571,Home_Kitchen_Item_571,Home & Kitchen,Brand_24,14879.36,8330.85,3.1
+1572,Electronics_Item_572,Electronics,Brand_28,29575.61,18201.71,3.2
+1573,Beauty_Item_573,Beauty,Brand_05,1497.03,853.3,2.9
+1574,Beauty_Item_574,Beauty,Brand_13,1056.16,779.75,3.4
+1575,Beauty_Item_575,Beauty,Brand_12,621.14,419.7,3.3
+1576,Fashion_Item_576,Fashion,Brand_03,3530.98,2669.09,3.7
+1577,Accessories_Item_577,Accessories,Brand_08,3182.26,2176.41,4.0
+1578,Accessories_Item_578,Accessories,Brand_06,5847.6,4040.05,4.3
+1579,Sports_Item_579,Sports,Brand_12,4279.0,3233.52,3.6
+1580,Books_Item_580,Books,Brand_26,410.8,210.32,4.2
+1581,Electronics_Item_581,Electronics,Brand_16,31092.74,16733.08,4.6
+1582,Electronics_Item_582,Electronics,Brand_03,18026.62,9685.73,3.9
+1583,Electronics_Item_583,Electronics,Brand_08,11925.03,6840.71,4.9
+1584,Beauty_Item_584,Beauty,Brand_27,2727.86,1653.15,3.0
+1585,Sports_Item_585,Sports,Brand_29,1123.71,613.18,4.4
+1586,Accessories_Item_586,Accessories,Brand_14,7354.87,3681.53,4.4
+1587,Home_Kitchen_Item_587,Home & Kitchen,Brand_12,6267.86,3887.67,4.0
+1588,Beauty_Item_588,Beauty,Brand_03,757.3,482.81,3.9
+1589,Fashion_Item_589,Fashion,Brand_30,5091.21,2734.61,4.8
+1590,Accessories_Item_590,Accessories,Brand_12,1191.28,866.79,4.8
+1591,Fashion_Item_591,Fashion,Brand_24,801.73,511.92,4.1
+1592,Electronics_Item_592,Electronics,Brand_23,8554.51,4708.85,5.0
+1593,Accessories_Item_593,Accessories,Brand_03,6784.24,3876.37,4.4
+1594,Fashion_Item_594,Fashion,Brand_25,2637.66,1790.42,5.0
+1595,Fashion_Item_595,Fashion,Brand_25,5791.88,3269.04,4.0
+1596,Books_Item_596,Books,Brand_14,1425.83,955.42,3.1
+1597,Fashion_Item_597,Fashion,Brand_01,3358.66,1835.83,4.1
+1598,Home_Kitchen_Item_598,Home & Kitchen,Brand_25,9773.05,6766.58,4.7
+1599,Electronics_Item_599,Electronics,Brand_12,3287.16,2281.68,4.1
+1600,Sports_Item_600,Sports,Brand_28,6571.57,3989.63,3.7
